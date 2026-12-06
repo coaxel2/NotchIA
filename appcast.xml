@@ -33,6 +33,48 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>2.9.28</title>
+            <pubDate>Sun, 06 Dec 2026 21:54:31 +0100</pubDate>
+            <link>https://github.com/coaxel2/NotchIA/releases</link>
+            <sparkle:version>20928</sparkle:version>
+            <sparkle:shortVersionString>2.9.28</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>🎮 Nouvel onglet Jeux, gratuit</h2>
+
+<p>NotchIA reconnaît maintenant tout seul les jeux auxquels tu joues sur ton Mac, dès leur lancement : jeux Steam et Epic, émulateurs, Minecraft, jeux Windows lancés avec Wine, et tout jeu en plein écran qui sollicite fortement la carte graphique. Chaque partie est chronométrée.</p>
+
+<ul>
+<li>L'onglet Jeux affiche la partie en cours, le temps de jeu du jour et les jeux les plus joués de la semaine.</li>
+<li>Pendant une partie, l'encoche ne s'affiche plus d'elle-même. Un jeu en plein écran la masque, sauf si « Cacher la notch en plein écran » est réglé sur « Ne jamais masquer ».</li>
+<li>À la fermeture du jeu, la durée de la partie s'affiche (réglable).</li>
+<li>Une app reconnue à tort se retire d'un clic, et un jeu oublié s'ajoute à la main.</li>
+<li>Le temps de jeu reste sur ton Mac, 30 jours.</li>
+</ul>
+
+<p>L'onglet Jeux est inclus dans la version gratuite.</p>
+
+<h2>🧩 Une encoche plus étroite quand tu masques des onglets</h2>
+
+<p>Masquer les onglets dont tu ne te sers pas rétrécit maintenant l'encoche ouverte. Fais un clic droit sur l'encoche pour cocher ou décocher les onglets sur place, ou passe par Réglages, Apparence. Le dernier onglet affiché ne peut pas être masqué.</p>
+
+<h2>⭐ Essaie NotchIA Pro gratuitement pendant 3 jours</h2>
+
+<p>Tu peux maintenant essayer tout NotchIA Pro pendant 3 jours avant de l'acheter : l'onglet IA pour suivre Claude Code et Codex, les notifications de fin de tour, Shelf et l'historique du presse-papiers.</p>
+
+<ul>
+<li>Le bouton « Essayer Pro 3 jours » est dans Réglages, Licence Pro, dans les réglages de chaque fonction Pro et dans le menu ✨ de la barre des menus.</li>
+<li>Un essai par Mac, sans carte bancaire : rien n'est facturé à la fin.</li>
+<li>Le nombre de jours restants s'affiche dans Réglages, Licence Pro et dans le menu ✨.</li>
+<li>À la fin de l'essai, NotchIA repasse en version gratuite sans rien effacer : tes réglages et tes données restent là si tu passes à Pro ensuite.</li>
+</ul>
+
+<h2>💬 « Claude te pose une question » (Pro)</h2>
+
+<p>Quand une réponse de Claude Code se termine par une question, la notification l'affiche directement : tu sais tout de suite que Claude attend ta réponse, et ce qu'il te demande. Sinon, « Claude a terminé » part dès que la réponse est complète.</p>
+]]></description>
+            <enclosure url="https://github.com/coaxel2/NotchIA/releases/download/v2.9.28/NotchIA.dmg" length="14377908" type="application/octet-stream" sparkle:edSignature="7j/rIkcLfGZve48J+LwtP5fozR+dfncoDM13jsSK9RJ1I+9ynd8djy2tG66iDeWVz62FzAAtj/tzz5miupSUAQ=="/>
+        </item>
+        <item>
             <title>2.9.27</title>
             <pubDate>Wed, 28 Oct 2026 20:45:11 +0100</pubDate>
             <link>https://github.com/coaxel2/NotchIA/releases</link>
