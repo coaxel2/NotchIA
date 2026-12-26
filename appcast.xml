@@ -33,6 +33,48 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>2.9.29</title>
+            <pubDate>Sat, 26 Dec 2026 23:03:20 +0100</pubDate>
+            <link>https://github.com/coaxel2/NotchIA/releases</link>
+            <sparkle:version>20929</sparkle:version>
+            <sparkle:shortVersionString>2.9.29</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>🔑 Abonnement mensuel : Pro reste actif après chaque renouvellement</h2>
+<p>Certains abonnés à jour de leurs paiements pouvaient perdre Pro au bout d'un mois. C'est corrigé : NotchIA suit la date de renouvellement réelle. Si cela t'est arrivé, installe cette version et ouvre-la avec une connexion Internet : Pro revient tout seul.</p>
+<ul>
+<li>« Vérifier maintenant » dit clairement quand le serveur n'est pas joignable.</li>
+<li>Une nouvelle clé se colle directement par-dessus l'ancienne.</li>
+<li>« Déconnecter » demande une confirmation.</li>
+</ul>
+<h2>🔒 Tes mots de passe restent hors de l'historique (Pro)</h2>
+<p>L'historique du presse-papiers ignore maintenant ce que ton gestionnaire de mots de passe signale comme confidentiel. Ce que tu copies pendant que l'historique est coupé n'est plus ajouté quand tu le réactives, et vider l'historique demande un second clic.</p>
+<h2>🤖 NotchIA demande avant de toucher aux réglages de Claude Code (Pro)</h2>
+<p>Pour afficher la place exacte utilisée par chaque session, NotchIA ajoute une ligne de statut à Claude Code. Il te demande maintenant ton accord avant.</p>
+<ul>
+<li>Si tu refuses, le suivi continue avec une estimation.</li>
+<li>Tu peux changer d'avis dans Réglages, IA Code. Ta propre ligne de statut est conservée.</li>
+<li>Si tu l'utilisais déjà, rien ne change.</li>
+<li>Les projets au nom très long ou accentué sont mieux reconnus.</li>
+</ul>
+<h2>🎬 Téléchargement de vidéos réparé (Pro)</h2>
+<p>L'installation des outils vidéo échouait quand ils n'étaient pas déjà sur le Mac. Elle fonctionne de nouveau, avec une version de ffmpeg préparée pour les Mac Apple Silicon et Intel et contrôlée avant chaque utilisation. La barre de progression avance enfin pendant le téléchargement.</p>
+<h2>📁 Une étagère plus fiable (Pro)</h2>
+<ul>
+<li>Coup d'œil, Afficher dans le Finder, Copier le chemin et les actions sur les images marchent maintenant dans toutes les langues.</li>
+<li>Un fichier rangé sur un disque débranché reste dans l'étagère.</li>
+</ul>
+<h2>✨ Et aussi</h2>
+<ul>
+<li>« Réduire les animations » de macOS est respecté dans toute l'app.</li>
+<li>Les boutons sont nommés pour VoiceOver.</li>
+<li>Les paroles s'affichent aussi quand le nom de l'artiste contient « &amp; », et celles du morceau précédent ne restent plus.</li>
+<li>Des textes qui restaient dans une autre langue sont traduits en français, anglais, espagnol et allemand.</li>
+<li>Tu changes de Mac ? Tu peux maintenant retirer l'ancien toi-même depuis notchia.app/account, dans « Mes Mac ».</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/coaxel2/NotchIA/releases/download/v2.9.29/NotchIA.dmg" length="14494090" type="application/octet-stream" sparkle:edSignature="957Z21F16mGrlUbmplfB4sEqKtrisHqTJKVdsAtFHf/lQhtLoO+hhHp8hHLiSl+25Jn/F9GVqI+NhUgHxip6AQ=="/>
+        </item>
+        <item>
             <title>2.9.28</title>
             <pubDate>Sun, 06 Dec 2026 21:54:31 +0100</pubDate>
             <link>https://github.com/coaxel2/NotchIA/releases</link>
