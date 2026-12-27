@@ -33,6 +33,29 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>2.9.31</title>
+            <pubDate>Sun, 27 Dec 2026 15:57:10 +0100</pubDate>
+            <link>https://github.com/coaxel2/NotchIA/releases</link>
+            <sparkle:version>20931</sparkle:version>
+            <sparkle:shortVersionString>2.9.31</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>🎬 La miniature, même sur HBO Max</h2>
+<p>La 2.9.30 affichait la miniature ou le logo du site que tu regardes. Il restait des cas où le logo de Chrome revenait : ils sont corrigés.</p>
+<ul>
+<li><strong>HBO Max :</strong> tu vois l'image de l'épisode ou du film quand HBO Max publie sa fiche, sinon le logo HBO Max. Netflix, Disney+ et Prime Video montrent aussi l'image du programme quand leur page publique la donne.</li>
+<li><strong>Un onglet YouTube ouvert à côté</strong> ne fait plus perdre le bon site, même si tu passes sur un autre onglet pendant le film.</li>
+<li><strong>Pendant une publicité,</strong> l'image reste en place, sans revenir au logo du navigateur.</li>
+<li><strong>Deux Chrome ouverts,</strong> par exemple avec un outil de test comme Playwright : NotchIA lit celui qui joue vraiment.</li>
+<li>Si le site n'est pas trouvé du premier coup, NotchIA réessaie toute seule.</li>
+</ul>
+<h2>🌍 Digest</h2>
+<p>Les catégories de sources (Tout, IA, Bourse...) s'affichent maintenant dans la langue de l'app, en anglais, en espagnol et en allemand.</p>
+<h2>🔒 Et ta vie privée</h2>
+<p>Rien ne change : NotchIA ne contacte que le site que tu regardes, sans tes cookies et sans passer par un autre service. Les fenêtres privées de Chrome ne sont pas lues.</p>
+]]></description>
+            <enclosure url="https://github.com/coaxel2/NotchIA/releases/download/v2.9.31/NotchIA.dmg" length="14771084" type="application/octet-stream" sparkle:edSignature="ftORYmLYZ8WAvxE5XQPJHU1t4VSrtH7AerkQ5PPaMXM2oqU/CjvjZdRf+Kh1lBUzlaTQQxSWVGnmG9boLpooAw=="/>
+        </item>
+        <item>
             <title>2.9.30</title>
             <pubDate>Sun, 27 Dec 2026 01:20:42 +0100</pubDate>
             <link>https://github.com/coaxel2/NotchIA/releases</link>
