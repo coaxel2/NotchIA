@@ -33,6 +33,25 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>2.9.30</title>
+            <pubDate>Sun, 27 Dec 2026 01:20:42 +0100</pubDate>
+            <link>https://github.com/coaxel2/NotchIA/releases</link>
+            <sparkle:version>20930</sparkle:version>
+            <sparkle:shortVersionString>2.9.30</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>🎬 Fini le logo de Chrome à la place de tes vidéos</h2>
+<p>Hors de YouTube et Twitch, l'encoche affichait souvent le logo de ton navigateur en guise de pochette. Elle montre maintenant la miniature de ce que tu regardes ou, à défaut, le logo du site.</p>
+<ul>
+<li>Quand la page du programme donne une image, tu vois sa miniature : par exemple un film sur Pluto TV, une série Netflix, un replay ARTE, france.tv ou TF1+.</li>
+<li>Quand le site garde ses images pour ses abonnés, ou pour une chaîne en direct, tu vois le logo du site : HBO Max, Disney+, Prime Video, Pluto TV en direct.</li>
+<li>Le logo du navigateur ne reste que si NotchIA ne sait pas quel onglet joue. C'est toujours le cas avec Firefox quand le site ne fournit pas de pochette.</li>
+</ul>
+<h2>🔒 Et ta vie privée</h2>
+<p>NotchIA ne contacte que le site que tu regardes déjà, sans tes cookies et sans passer par un autre service. L'adresse de la page n'est jamais enregistrée, et les fenêtres privées de Chrome ne sont pas lues.</p>
+]]></description>
+            <enclosure url="https://github.com/coaxel2/NotchIA/releases/download/v2.9.30/NotchIA.dmg" length="14666145" type="application/octet-stream" sparkle:edSignature="lWhio0WHjrL2C0GNB/WIUUrIIoKVgQnYYjGD1E+ga1pvitEBTgbyMj/dtvQ5XKEFq8gg7/qj8z6IdouIMQ5gCQ=="/>
+        </item>
+        <item>
             <title>2.9.29</title>
             <pubDate>Sat, 26 Dec 2026 23:03:20 +0100</pubDate>
             <link>https://github.com/coaxel2/NotchIA/releases</link>
