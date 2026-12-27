@@ -33,6 +33,28 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>2.9.32</title>
+            <pubDate>Sun, 27 Dec 2026 19:22:08 +0100</pubDate>
+            <link>https://github.com/coaxel2/NotchIA/releases</link>
+            <sparkle:version>20932</sparkle:version>
+            <sparkle:shortVersionString>2.9.32</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>🎬 Tes services de vidéo, passés en revue un par un</h2>
+<p>Après HBO Max dans la 2.9.31, les autres services ont été passés en revue un par un, et ce qui manquait est corrigé.</p>
+<ul>
+<li><strong>Séries Netflix, Apple TV, Paramount+ et ADN :</strong> l'image du programme s'affiche dans des cas où tu ne voyais que le logo, quand le site la publie.</li>
+<li><strong>Publicités YouTube :</strong> NotchIA reconnaît que c'est toujours YouTube, même quand la publicité annonce un autre titre.</li>
+<li><strong>Reprise après une pause :</strong> l'encoche ne clignote plus quand tu relances une vidéo.</li>
+<li><strong>Changement de site :</strong> le logo du site que tu viens de fermer ne reste plus sur la vidéo suivante.</li>
+<li><strong>france.tv, M6+, Plex, Rakuten TV, Prime Video sur Amazon et les chaînes Kick au nom très court</strong> sont mieux reconnus.</li>
+</ul>
+<p>Quand un site ne publie pas d'image, comme Crunchyroll, Canal+ ou Molotov, tu vois son logo.</p>
+<h2>🔒 Et ta vie privée</h2>
+<p>Rien ne change : NotchIA ne contacte que le site que tu regardes, sans tes cookies et sans passer par un autre service.</p>
+]]></description>
+            <enclosure url="https://github.com/coaxel2/NotchIA/releases/download/v2.9.32/NotchIA.dmg" length="14779573" type="application/octet-stream" sparkle:edSignature="yIqoRCnDj95NKfnzm2tCD/NP5kLlQJ5OTXL7yYzn3bsSFjQq4zAmX/YWTqB22Kpx4+nG5LzjXNoJ724xr0vIBw=="/>
+        </item>
+        <item>
             <title>2.9.31</title>
             <pubDate>Sun, 27 Dec 2026 15:57:10 +0100</pubDate>
             <link>https://github.com/coaxel2/NotchIA/releases</link>
