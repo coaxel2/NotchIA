@@ -33,6 +33,26 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <title>2.9.33</title>
+            <pubDate>Sun, 27 Dec 2026 23:32:47 +0100</pubDate>
+            <link>https://github.com/coaxel2/NotchIA/releases</link>
+            <sparkle:version>20933</sparkle:version>
+            <sparkle:shortVersionString>2.9.33</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>📅 Tes rendez-vous, rappelés dans l'encoche</h2>
+<p>Cinq minutes avant un rendez-vous de ton calendrier, l'encoche affiche son nom et le temps qu'il te reste, pendant quelques secondes.</p>
+<ul>
+<li><strong>Deux rendez-vous à la même heure ?</strong> Ils passent l'un après l'autre.</li>
+<li><strong>Encoche ouverte, app en plein écran ou jeu en cours ?</strong> Le rappel attend que l'encoche soit libre, tant que le rendez-vous n'a pas commencé.</li>
+<li><strong>Pas envie d'être rappelé ?</strong> Coupe-le dans Réglages &gt; Calendrier.</li>
+</ul>
+<p>Jusqu'ici, ce rappel ne s'affichait pas avec les réglages d'origine. C'est corrigé. Les événements sur toute la journée ne sont pas rappelés.</p>
+<h2>🤖 Le chrono de Claude repart au bon moment</h2>
+<p>Quand Claude Code se remet au travail tout seul, ou parce qu'une autre session lui écrit, le chrono repart maintenant de zéro. Avant, il pouvait compter depuis ta dernière demande et afficher des heures de trop.</p>
+]]></description>
+            <enclosure url="https://github.com/coaxel2/NotchIA/releases/download/v2.9.33/NotchIA.dmg" length="14824428" type="application/octet-stream" sparkle:edSignature="Dw3nWxIYRC0UvyDpIDsNtNYA4FQzXgPlChw9fjcUZXJwxDc13FzGlzpFquYUlEoZAf3BRbMmLwhqsNvGAjGADQ=="/>
+        </item>
+        <item>
             <title>2.9.32</title>
             <pubDate>Sun, 27 Dec 2026 19:22:08 +0100</pubDate>
             <link>https://github.com/coaxel2/NotchIA/releases</link>
